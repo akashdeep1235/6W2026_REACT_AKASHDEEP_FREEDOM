@@ -158,7 +158,7 @@ export default function Home() {
 
                       <h1
                         style={{ color: "black" }}
-                        className="display-1 mb-3 animated slideInDown"
+                        className="display-1 mb-5 animated slideInDown"
                       >
                         Tired of Your 9-5 Job?
                       </h1>
@@ -171,7 +171,7 @@ export default function Home() {
                       </h1>
 
                       <Link
-                        to="/register"
+                        to="/uregister"
                         className="btn btn-primary py-sm-3 px-sm-4"
                       >
                         Join Now
@@ -192,8 +192,9 @@ export default function Home() {
 
               <img
                 className="w-100"
-                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1200"
+                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=612&h=612&fit=crop"
                 alt="Freelancers working together"
+                style={{ height: "750px", objectFit: "cover" }}
               />
 
               <div className="carousel-caption bg-transparent">
@@ -212,7 +213,7 @@ export default function Home() {
                       </h1>
 
                       <Link
-                        to="/register"
+                        to="/uregister"
                         className="btn btn-primary py-sm-3 px-sm-4"
                       >
                         Join Now
@@ -403,7 +404,7 @@ export default function Home() {
 
               <Link
                 className="btn btn-primary py-3 px-4"
-                to="/skills"
+                to="/work"
               >
                 Explore More
               </Link>
@@ -559,7 +560,7 @@ export default function Home() {
 
               <Link
                 className="btn btn-primary py-3 px-4"
-                to="/skills"
+                to="/work"
               >
                 Explore More
               </Link>
