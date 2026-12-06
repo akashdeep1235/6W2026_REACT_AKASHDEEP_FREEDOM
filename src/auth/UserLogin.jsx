@@ -79,9 +79,16 @@ export default function UserLogin() {
       else if (err.message === "User profile not found") {
         toast.error("User profile not found in database");
       }
+      else if (err.code === "auth/too-many-requests") {
+        toast.error("Too many attempts. Please try again later.");
+      }
+      else if (err.code === "auth/network-request-failed") {
+        toast.error("Network error. Check your internet connection.");
+      }
       else {
         toast.error("Login failed. Please try again.");
       }
+
 
     }
     finally {

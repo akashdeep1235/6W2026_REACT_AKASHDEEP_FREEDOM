@@ -277,6 +277,7 @@ export default function URegister() {
               placeholder="Enter email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
+              required
             />
 
 
