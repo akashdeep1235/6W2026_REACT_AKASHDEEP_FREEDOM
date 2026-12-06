@@ -171,7 +171,7 @@ export default function Home() {
                       </h1>
 
                       <Link
-                        to="/skills"
+                        to="/register"
                         className="btn btn-primary py-sm-3 px-sm-4"
                       >
                         Join Now
@@ -212,10 +212,10 @@ export default function Home() {
                       </h1>
 
                       <Link
-                        to="/skills"
+                        to="/register"
                         className="btn btn-primary py-sm-3 px-sm-4"
                       >
-                        Explore Skills
+                        Join Now
                       </Link>
 
                     </div>
